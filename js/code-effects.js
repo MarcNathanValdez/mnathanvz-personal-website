@@ -11,13 +11,13 @@
 const CODE_SYMBOLS = ["</>", "{ }", "=>", "( )", "[ ]", ";", "&&", "===", "<div>", "const", "fn()", "#", "$", "//", "++"];
 
 const CODE_SAMPLE = `const marc = {
-  role: "IT Specialist",
+  role: "IT Specialist & Front-end Dev",
   web: ["HTML", "CSS", "JavaScript", "PHP"],
   design: ["Photoshop", "Illustrator", "Canva"],
   video: ["CapCut", "Filmora Go"],
   ai: [
     "ChatGPT", "Claude",
-    "Amazon Polly", "AI Chatbot Botcake",
+    "VO AI Amazon Polly", "BotCake automation",
   ],
   available: true,
 };
