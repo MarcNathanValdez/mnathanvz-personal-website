@@ -133,6 +133,8 @@ const PORTFOLIO_ITEMS = [
   { type: "video", category: "shortVideo", title: "Lancaster New City", tools: "Talking heads", src: INNER_SPARC + "New Lancaster City.mp4" },
 
   /* ---------- Websites ---------- */
-  { type: "website", category: "website", title: "Riot Music Studio", tools: "HTML, CSS, PHP and JavaScript", src: WEBSITES + "riotmusicstudio.png", link: "https://marcnathanvaldez.github.io/riotmusicroom/" },
+  { type: "website", category: "website", title: "PSPACE App", tools: "", src: WEBSITES + "pspace-app.jpg", link: "https://pspace.app/" },
+  { type: "website", category: "website", title: "PSPACE Internal Hub", tools: "", src: WEBSITES + "pspace-internal-hub.jpg", link: "https://pspace.app/internal" },
+  { type: "website", category: "website", title: "Entikis Consulting and Bookkeeping", tools: "", src: WEBSITES + "entikis-website.jpg", link: "https://www.entikis.com/" },
   { type: "website", category: "website", title: "Real Property Management", tools: "Go High Level", src: WEBSITES + "Wealth Optimizer Website.png", link: "https://rpmoptimizer.com/" },
 ];
