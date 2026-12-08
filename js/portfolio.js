@@ -125,7 +125,6 @@ function cardMarkup(item, index) {
         <span class="work-thumb" data-tilt>${media}${badge}<span class="work-view">View</span></span>
         <span>
           <span class="work-title">${item.title}</span>
-          ${item.tools ? `<span class="work-tools">${item.type === "image" || item.type === "website" ? "Made with " : ""}${item.tools}</span>` : ""}
         </span>
       </button>
     </li>`;
@@ -221,7 +220,7 @@ function showItem(index, direction = 0) {
   }
 
   lightbox.querySelector("h2").textContent = item.title;
-  lightbox.querySelector("p").textContent = item.tools ? `${item.type === "image" ? "Made with " : ""}${item.tools}` : "";
+  lightbox.querySelector("p").textContent = ""; // titles only, no "Made with" line
   lightbox.querySelector(".lightbox-counter").textContent = `${currentIndex + 1} / ${visibleItems.length}`;
 
   let action = `<a class="btn btn-ghost" href="${src}" target="_blank" rel="noopener">Open full size</a>`;
